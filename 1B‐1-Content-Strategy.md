@@ -22,7 +22,19 @@ Jonathan is a residential contractor focused on building eco-friendly houses. He
   Jonathan needs a way to buy some plants in a reasonable amount so that he can build beautiful houses on a low budget.
 
 ## Call to action 
-## Explore Our Resources:
+### Explore Our Resources:
  
 Excited about growing some cool plants? Click here to book an appointment. 
 
+## Content outline
+
+### Universal contents
+    1. Header
+    * Logo
+    * Navbar
+    * Hero Image 
+ 
+    2. Footer
+    * Copyright information
+    * Links to the social media accounts 
+    * Short navigation
