@@ -12,3 +12,8 @@
 ## Need Statement 
  * Donnie needs a way to buy some plants so that he can start building a garden in his new house.
  * Jonathan needs a way to buy some plants in a reasonable amount so that he can build beautiful houses on a low budget.
+## Call to action 
+###Explore Our Resources:
+ 
+Excited about growing some cool plants? Click here to book an appointment. 
+
