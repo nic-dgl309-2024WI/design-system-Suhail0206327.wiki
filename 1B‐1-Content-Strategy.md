@@ -39,3 +39,22 @@ Excited about growing some cool plants? Click here to book an appointment.
     * Copyright information
     * Links to the social media accounts 
     * Short navigation
+
+### Home page
+
+1. Header and navigations
+2. Hero image
+3. User Testimonials
+4. Footer
+
+### About Us 
+
+1. Header and navigations
+2. Media Gallery
+3. Footer
+
+### Contact Us 
+
+1. Header and navigations
+2. Form to book an appointment
+3. Footer
