@@ -1,5 +1,7 @@
 # Outback Nursery Site Redesign
 ## Business goals
+* Creating a user-friendly interface
+* Providing a proper call to action section
 * Promote gardening
 * Community engagement
 * Prioritize Native plants
