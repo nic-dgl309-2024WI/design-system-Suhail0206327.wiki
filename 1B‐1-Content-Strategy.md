@@ -10,5 +10,5 @@
 ## Jonathan
  * Jonathan is a residential contractor focused on building eco-friendly houses. He is a hippie. One of his main goals is to build houses suitable for the environment with the least budget. But most of the nurseries are expensive.
  ## Need Statement 
-     Donnie needs a way to buy some plants so that he can start building a garden in his new house.
-     Jonathan needs a way to buy some plants in a reasonable amount so that he can build beautiful houses on a low budget.
+     * Donnie needs a way to buy some plants so that he can start building a garden in his new house.
+     * Jonathan needs a way to buy some plants in a reasonable amount so that he can build beautiful houses on a low budget.
