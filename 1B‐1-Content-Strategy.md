@@ -29,12 +29,13 @@ Excited about growing some cool plants? Click here to book an appointment.
 ## Content outline
 
 ### Universal contents
-    1. Header
+    
+1. Header
     * Logo
     * Navbar
     * Hero Image 
  
-    2. Footer
+2. Footer
     * Copyright information
     * Links to the social media accounts 
     * Short navigation
