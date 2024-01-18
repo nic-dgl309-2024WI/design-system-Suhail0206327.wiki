@@ -6,7 +6,9 @@
 * Customer Satisfaction
 ## User personas
 ## Donnie Darko
-   * An elementary school teacher, who is interested in gardening. Donnie is teaching environmental studies. He loves plants and environments. He bought a new house and he is planning to build a nice garden nearby. In his free time, he likes to visit parks.
+    An elementary school teacher, who is interested in gardening. Donnie is teaching environmental studies. He loves plants and environments. He bought a new house and he is planning to build a nice garden nearby. But he is not able to find a suitable place to buy the plants. In his free time, he likes to visit parks.
 ## Jonathan
- * Jonathan is a residential contractor focused on building eco-friendly houses. He is a hippie. One of his main goals is to build houses suitable for the environment with the least budget.
-      
+ *Jonathan is a residential contractor focused on building eco-friendly houses. He is a hippie. One of his main goals is to build houses suitable for the environment with the least budget. But most of the nurseries are expensive.
+ ## Need Statement 
+     Donnie needs a way to buy some plants so that he can start building a garden in his new house.
+     Jonathan needs a way to buy some plants in a reasonable amount so that he can build beautiful houses on a low budget.
