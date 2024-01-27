@@ -8,9 +8,9 @@
 * Contact Information
 
 ## Product page
-  * Product name
-  * Price 
-  * Specifications
+  * Products gallery
+  * Ratings
+  * Customer reviews
 
 ## About Us Page
    * Our history 
