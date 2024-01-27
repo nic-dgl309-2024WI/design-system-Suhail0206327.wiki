@@ -13,6 +13,6 @@
   * Specifications
 
 ## Contact Us Page
-   * Contact Form (Fields for Name, Email, Message)
-   * Location Map (Embedded Map)
-   * Social Media Links (Icons with Links)
+   * Contact Form 
+   * Location Map
+   * Social Media Links
