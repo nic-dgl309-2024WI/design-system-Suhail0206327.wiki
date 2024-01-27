@@ -8,7 +8,8 @@
 * Contact Information
 
 ## Product page
-  * Products gallery
+  * Product cards 
+  * Products Gallery
   * Ratings
   * Customer reviews
 
