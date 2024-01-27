@@ -3,7 +3,7 @@
 ## Home page 
 * Header
 * Hero
-* About Us Section
+* Testimonials
 * Services Section
 * Contact Information
 
@@ -11,6 +11,11 @@
   * Product name
   * Price 
   * Specifications
+
+## About Us Page
+   * Our history 
+   * Team members
+   * Our mission
 
 ## Contact Us Page
    * Contact Form 
