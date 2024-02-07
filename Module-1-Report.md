@@ -1,7 +1,7 @@
 # Report and project revision
 
-##Tasks
+## Tasks
  
- *Developer page
- *Content strategy
- *Site map 
+ * Developer page
+ * Content strategy
+ * Site map 
