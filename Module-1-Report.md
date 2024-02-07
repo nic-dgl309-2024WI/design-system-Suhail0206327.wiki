@@ -10,3 +10,5 @@
 
   I got the feedback on the site map that I haven't included the sub-pages and contents of the main pages properly.
   Then I was also told to use another picture for my bio. Like something professional.
+## Revision
+  Based on the feedback I got I will be focusing on organizing my contents properly and categorizing the sub-pages and contents accordingly. Moreover, I will be using another picture of mine for bio
