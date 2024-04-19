@@ -11,7 +11,9 @@ Dive into our comprehensive documentation website, your gateway to understanding
 
 Access the comprehensive GitHub repository housing the Outback Nursery Design System's CSS sheet. This repository serves as a centralized hub for developers and designers, offering easy access to the latest version of the CSS framework. Simply clone or fork the repository to incorporate the design system seamlessly into your projects.
 
-### Demo Site: Explore the demo site, where you can witness firsthand how each part of the design system integrates into real-world contexts. From effective color palettes to versatile components, experience Outback Nursery's design system in action, sparking inspiration for your own projects.
+### Demo Site: 
+
+Explore the demo site, where you can witness firsthand how each part of the design system integrates into real-world contexts. From effective color palettes to versatile components, experience Outback Nursery's design system in action, sparking inspiration for your own projects.
 
 ### About Me: 
 
